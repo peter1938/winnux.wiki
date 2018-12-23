@@ -1,6 +1,6 @@
 Welcome to the winnux wiki!  
 **Mögliche Dateiformate**  
-![Peter (Image)](https://1drv.ms/u/s!AvO-D6Fr83ZvzS-WtDoLUM4oLv59)  
+![Peter (Image)](https://1drv.ms/u/s!AvO-D6Fr83ZvzS-WtDoLUM4oLv59)
 
 [RTF](https://1drv.ms/u/s!AvO-D6Fr83ZvzSo8-cLGieVIWa2Z)  
 
